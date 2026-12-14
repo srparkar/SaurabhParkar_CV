@@ -1,0 +1,401 @@
+%-------------------------
+% Resume in Latex
+% Author : Jake Gutierrez
+% Based off of: https://github.com/sb2nov/resume
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{fontawesome5}
+\usepackage{multicol}
+\setlength{\multicolsep}{-3.0pt}
+\setlength{\columnsep}{-1pt}
+\input{glyphtounicode}
+\usepackage{ragged2e}
+\usepackage{enumitem}
+\usepackage{academicons} % For academic-related icons
+
+
+%----------FONT OPTIONS----------
+% sans-serif
+% \usepackage[sfdefault]{FiraSans}
+% \usepackage[sfdefault]{roboto}
+% \usepackage[sfdefault]{noto-sans}
+% \usepackage[default]{sourcesanspro}
+
+% serif
+% \usepackage{CormorantGaramond}
+% \usepackage{charter}
+
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.6in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1.19in}
+\addtolength{\topmargin}{-.7in}
+\addtolength{\textheight}{1.4in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large\bfseries
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\classesList}[4]{
+    \item\small{
+        {#1 #2 #3 #4 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{1.0\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \textbf{\small #2} \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{1.001\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & \textbf{\small #2}\\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemi{$\vcenter{\hbox{\tiny$\bullet$}}$}
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.0in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+    {\href{https://srparkar.github.io/}{\Huge \scshape Saurabh Parkar}} \\ 
+    \vspace{1pt}    Honolulu, HI 96848 \\ \vspace{1pt}
+    % \small \raisebox{-0.1\height}\faPhone\ 551-328-5255 ~ 
+    \href{mailto:sparkar@hawaii.edu}{\raisebox{-0.2\height}\faEnvelope\  \underline{sparkar@hawaii.edu}} ~
+    \href{https://srparkar.github.io/}{\raisebox{-0.2\height}\faGlobe\  \underline{srparkar.github.io}} ~
+    \href{https://linkedin.com/in/saurabhparkar25/}{\raisebox{-0.2\height}\faLinkedin\ \underline{saurabhparkar25}}  ~
+    \href{https://github.com/nexuseli18}{\raisebox{-0.2\height}\faGithub\ \underline{nexuseli18}} ~
+    % {\raisebox{-0.2\height}\faGlobe\ \href{https://srparkar.github.io/}{\underline{Website}}}
+    \vspace{-8pt}
+\end{center}
+
+\section{Summary}
+    \begin{justify}
+        I am a Ph.D student at University of Hawai‘i at Mānoa. My research focuses on advancing next-generation wireless networks, with primary focus on O-RAN architecture, integrated sensing and communication (ISAC), and network security. Looking ahead, I aim to advance intelligent, secure, and adaptable 6G/Next-G systems to enable applications in localization and spatial sensing, autonomous networking, IoT connectivity, and resilient cyber-physical infrastructures. I was awarded \emph{1st Place at the ECE Research Scholarship Expo – Spring 2024} for my work on federated RF fingerprinting in O-RAN architectures.
+        I completed my graduate studies in \textit{M.S. Applied Artificial Intelligence} from \textit{Stevens Institute of Technology}, and undergraduate studies in \textit{Computer Engineering} at \textit{Rajiv Gandhi Institute of Technology (Mumbai University)}.
+    \end{justify}
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {University of Hawaii at Mānoa}{Jan 2026 --}
+      {Ph.D. in Electrical and Computer Engineering}{Honolulu, HI}
+    \resumeSubheading
+      {Stevens Institute of Technology}{Sept 2023 -- May 2025}
+      {Master of Science in Applied Artificial Intelligence }{Hoboken, NJ}
+    \resumeSubheading
+      {Mumbai University}{Aug 2019 -- May 2023}
+      {Bachelor of Engineering in Computer Engineering }{Mumbai, MH}
+  \resumeSubHeadingListEnd
+
+%-----------EXPERIENCE-----------
+\section{Research Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {University of Hawaii at Mānoa}{Jan 2026 - Present}
+      {Research Assistant}{Honolulu, HI}
+      \vspace{-6pt}
+      \resumeSubSubheading{\textbf{Advisor: Prof. Xiaochan Xue}}{}
+      \resumeSubSubheading{\textbf{Project 1: Open Radio Access Network (O-RAN) Deployment}}{\hspace{2.5cm}Jan 2026 - Present}
+      \resumeItemListStart
+        \resumeItem{Deployed and configured an O-RAN-based 5G testbed using open-source RAN components, near-RT RIC, xApps, and supporting Kubernetes infrastructure.}
+        \resumeItem{Integrated monitoring and visualization tools such as Grafana, InfluxDB, and Telegraf to collect and analyze RAN performance metrics.}
+        \resumeItem{Worked on E2 interface/xApp experimentation to study programmable RAN control, network observability, and intelligent radio resource management.}
+      \resumeItemListEnd
+      \resumeSubSubheading{\textbf{Project 2: Fake Base Stations in 5G }}{\hspace{2.5cm}Jan 2026 - Present}
+      \resumeItemListStart
+        \resumeItem{Investigated 5G fake base station attack surfaces, focusing on early control-plane signaling and vulnerabilities in UE–gNB–core network interactions.}
+        \resumeItem{Analyzed NGAP/N2 signaling behavior to study how fake or compromised gNBs could trigger UE disconnection, denial-of-service, or context manipulation.}
+        \resumeItem{Built an experimental setup using SDR-based gNB/UE components and packet analysis tools to examine message crafting, replay, and detection opportunities.}
+      \resumeItemListEnd
+      
+    \resumeSubheading
+      {Stevens Institute of Technology}{Sept 2024 -- Dec 2025}
+      {Graduate Research Assistant}{Hoboken, NJ}
+      \vspace{-6pt}
+      \resumeSubSubheading{\textbf{Advisor: Prof. Shucheng Yu}}{}
+      \resumeSubSubheading{\textbf{Thesis: Contactless Respiratory Sensing using mmWave 5GNR and FMCW Radar}}{\hspace{1cm}Sept 2024 - Jun 2025}
+      \resumeItemListStart
+        \resumeItem{Developed a dual-modality contactless respiration monitoring system using 28 GHz 5G NR and 2 MHz FMCW radar within an ISAC framework, leveraging USRP-2974 SDRs and phased array antennas.}
+        \resumeItem{Built real-time signal acquisition and preprocessing pipelines; extracted respiration features from CSI and radar returns under indoor LoS conditions.}
+        \resumeItem{Boosted model robustness through synthetic augmentation and achieved 98\% accuracy across four breathing patterns using a 1D CNN trained on multi-modal features.}
+      \resumeItemListEnd
+      
+      \resumeSubSubheading{\textbf{Project 1: Federated Learning for RF Fingerprinting for Device Authentication}}{\hspace{1cm}Jan 2024 - Jun 2024}
+      \resumeItemListStart
+        \resumeItem{Implemented federated learning for RF device fingerprinting on the Open RAN (O-RAN) architecture; deployed a custom xApp on the Near-RT RIC for privacy-preserving, distributed training across base stations.}
+        \resumeItem{Simulated and validated performance on the POWDER testbed using X310/B210 USRPs, achieving 99.75\% classification accuracy in real-time 5G O-RAN conditions.}
+        \resumeItem{Awarded 1st Prize at ECE Research Expo Spring 2024 for innovation in secure and scalable wireless edge intelligence.}
+      \resumeItemListEnd
+      
+      \resumeSubSubheading{\textbf{Project 2: Deep Learning-Based Network Slicing for V2X Communication}}{\hspace{1cm}June 2024 - Aug 2024}
+      \resumeItemListStart
+        \resumeItem{Developed a deep learning-based network slicing predictor xApp to classify V2X sessions into Low Latency, High Bandwidth, and General slices for dynamic QoS management.}
+        \resumeItem{Trained on Berlin V2X dataset with engineered thresholds, achieving 92\% prediction accuracy and enabling adaptive resource allocation via Near-RT RIC.}
+        \resumeItem{Validated performance on an O-RAN testbed with simulated RSUs and UEs, replicating real-world mobility and traffic scenarios.}
+    \resumeItemListEnd
+  \resumeSubHeadingListEnd
+% \vspace{-16pt}
+
+
+%-----------PROJECTS-----------
+% \section{Projects}
+%     \vspace{-5pt}
+%     \resumeSubHeadingListStart
+%       \resumeProjectHeading
+%           {\textbf{Semi-Supervised Water Boundary Detection using Drone Imagery} $|$ \emph{Python, scikit-learn, pandas}}{Sept 2023}
+%           \resumeSubSubheading{AAI-695 – Applied Machine Learning}{}
+%            \resumeItemListStart
+%         \resumeItem{Downsized Geo TIFF images for computational efficiency.}
+%         \resumeItem{Implemented K-means clustering for auto-labeling sea and land pixels.}
+%         \resumeItem{Integrated SVM-C classifier for precise water boundary classification.}
+%         \resumeItem{Directly classified unseen data for efficient analysis.}
+%         \resumeItem{Utilized high-resolution drone imagery for accurate detection.}
+%         \resumeItem{Optimized semi-supervised learning with both labeled and unlabeled data.}
+%       \resumeItemListEnd
+%           \vspace{-13pt}
+%       \resumeProjectHeading
+%           {\textbf{CIFAR-10 Image Generation Using Generative Adversarial Network} $|$ \emph{Python, PyTorch, NumPy}}{Sept 2023}
+%           \resumeSubSubheading{AAI-627 – Data Acquisition, Modeling and Analysis: Big Data Analytics}{}
+%           \resumeItemListStart
+%             \resumeItem{Constructed Generator and Discriminator networks from scratch in PyTorch.}
+%             \resumeItem{Implemented a robust GAN architecture for image generation tasks.}
+%             \resumeItem{Employed the CIFAR-10 Dataset for training the GAN model.}
+%             \resumeItem{Enabled the generation of diverse images representing 10 distinct classes.}
+%             \resumeItem{Successfully generated synthetic images using the trained GAN model.}
+%             \resumeItem{Demonstrated the model's ability to produce realistic and varied visuals across different categories.}
+%           \resumeItemListEnd 
+%     \resumeSubHeadingListEnd
+% \vspace{-15pt}
+
+
+%-----------INVOLVEMENT---------------
+\section{Publications}
+\begin{enumerate}[leftmargin=0.32in, label={P.\arabic*}]
+    \item{\textbf{S. Parkar}, X. Xue, and S. Yu, “Admission Is Not Authorization: Cross-Association Attacks on 5G N2 Signaling,” IEEE INFOCOM 2027 – IEEE Conference on Computer Communications (INFOCOM 2027), Honolulu, USA, May 23, 2027.}
+    \item{\textbf{S. Parkar}, X. Xue, S. Li, and Y. Zheng, “SPECTRA: Spectrally disjoint OFDM–FMCW mmwave
+    ISAC with utility-driven mode selection,” IEEE Internet of Things Journal, 2026, \textbf{(Under review - Round 2)}.}
+    \item{X. Xue, S. Yu, \textbf{S. Parkar} and J. Li, “Waveform Design for ISAC: Trends and Future Directions”, IEEE ICNC 2026 - IEEE International Conference on Computing, Networking and Communications, Maui, Hawaii.}
+    \vspace{-5pt}
+    \item{X. Xue, \textbf{S. Parkar}, S. Yu and Y. Zheng, \textit{“AI-Assisted Composite ISAC for mmWave Respiration Pattern Recognition”}, IEEE AIoT 2025 - IEEE Annual Congress on Artificial Intelligence of Things, Osaka, Japan}
+    \vspace{-5pt}
+    \item{X. Xue, S. Yu, \textbf{S. Parkar} and Y. Zheng, \textit{“ROISD: RIS and O-RAN Assisted Intelligent Sensing for UAV Detection”}, IEEE AIoT 2025 - IEEE Annual Congress on Artificial Intelligence of Things, Osaka, Japan.}
+    \item{C.-H. Yu, T. Yang, \textbf{S. Parkar}, H. Cai, Y. Pan, S. Wu, X. Xue, and Y. Zheng, “Programmable Transmitarray-Assisted Near-Field ISAC for In-Cabin Occupancy Sensing,” in 2026 IEEE 1st Annual Integrated Sensing and Communication Conference (ISAC 2026), Lisbon, Portugal, Nov. 2026.}
+\end{enumerate}
+
+\section{Honors/ Awards}
+    \resumeSubHeadingListStart
+        \resumeSubheading{UHM Giving Tree Scholarship for Excellence in Research}{Nov 2026}{}{}
+        \vspace{-15pt}
+        \resumeSubheading{$1^{st}$ Place -- ECE Research Scholarship Spring'24}{June 2024}{}{}
+        \vspace{-15pt}
+        \resumeSubheading{Provost Masters Fellowship}{Sept 2023}{}{}
+        \vspace{-15pt}
+    \resumeSubHeadingListEnd
+\vspace{-10pt}
+    
+\section{Presentations/ Workshops}
+    \textbf{Presentations:}
+    \vspace{-5pt}
+    \begin{enumerate}[leftmargin=0.32in, label={P.\arabic*}]
+        \item{S. Parkar, X. Xue, S. Yu, "Federated Learning for RF Device Fingerprinting Over Open Radio Access Networks", $1^{st}$ Symposium on Emerging Topics in Networks, Systems, and Cybersecurity, Stevens Institute of Technology, NJ, USA, August 2024. \emph{(Poster Presentation)}}
+    \end{enumerate}
+    \vspace{-5pt}
+    \textbf{Workshops:}
+    \begin{enumerate}[leftmargin=0.4in, label={W.\arabic*}]
+        \item NSF CyberTraining: O-RAN-Based Cyberinfrastructure for Future-Generation Wireless Communication and Sensing, Yeshiva University, NY, USA, June 2026.  \emph{Invited for Talk on AI-RAN Application}
+        \item NSF CyberTraining: O-RAN-Based Cyberinfrastructure for Future-Generation Wireless Communication and Sensing, Stevens Institute of Technology, NJ, USA, June 2025.  \emph{Invited for instructions on hands-on SDR training}
+    \end{enumerate}
+
+\section{Graduate Student Mentor}
+
+\resumeSubHeadingListStart
+    \resumeSubheading{x96 Vertically Integrated Project/ AFRL SDR Challenge  }{Sept 2026}
+    {\textbf{Students: }Jingkai Ni, John Kirby Ramirez, Josiah Farias, Trevor Suzuki}{}
+        \resumeItemListStart
+        % \vspace{-16pt}
+            \resumeItem{Leading an undergraduate research team developing a real-time wireless digital-twin and mapping platform integrating mobile robotics, environmental sensing, and 5G/O-RAN infrastructure.}
+        \resumeItemListEnd
+    \resumeSubheading{JESSE - Summer 2026 }{June - July 2026}
+    {\textbf{Students: }Kensei Narahara, Jayden Lau, Tim He}{}
+        \resumeItemListStart
+        % \vspace{-16pt}
+            \resumeItem{Mentored a team of high-school students in 5G and O-RAN research, guiding the development of an O-RAN-integrated robotic platform with remote camera and navigation capabilities.}
+        \resumeItemListEnd
+    \resumeSubheading{AFRL SDR Challenge }{Sept 2025 -- May 2026}
+    {\textbf{Students: }Lenny Yanza, Shaun George, Karen Caguana}{}
+        \resumeItemListStart
+        % \vspace{-16pt}
+            \resumeItem{Led a cross-institutional research team exploring RIS-assisted O-RAN approaches for UAV detection as part of the AFRL SDR Challenge.}
+        \resumeItemListEnd
+\resumeSubHeadingListEnd
+
+
+\section{Academic Services}
+ \begin{itemize}[leftmargin=0.2in]
+    \item{TPC Reviewer IEEE HealthCom 2026: Papers \& Posters}
+    \vspace{-5pt}
+    \item{Reviewer: IEEE WCIHS 2026}
+    \vspace{-5pt}
+    \item{Reviewer: UHM GSO Academic Enrichment Awards -- Spring 2026}
+    \vspace{-5pt}
+    \item{Volunteer: 1st iCNS/ECE Symposium on AI Research and Innovations (SIT) -- Spring 2025}
+ \end{itemize}
+
+\section{Professional Experience}
+  \resumeSubHeadingListStart
+      \resumeSubheading
+      {Stevens Institute of Technology}{Jan 2025 -- May 2025}
+      {Graduate Student Grader -- Course: AAI-551}{Hoboken, NJ}
+      \resumeItemListStart
+        \resumeItem{Evaluated weekly programming labs, homework, and exams, applying a detailed rubric covering Python syntax, OOP, and data structure fundamentals.}
+        \resumeItem{Held office hours to debug code, clarify lecture material, and guide best practices, resolving student questions.}
+        \resumeItem{Assisted the instructor to refine grading rubrics, develop sample solutions, and maintain grade records in the Canvas LMS for transparent, consistent assessment.}
+
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Line Leverage}{May 2024 -- Dec 2024}
+      {Machine Learning Intern}{Staten Island, NY}
+      \resumeItemListStart
+        \resumeItem{Sourced and curated statistical data on NBA teams and players.}
+        \resumeItem{Analyzed statistical factors to identify key features influencing team performance.}
+        \resumeItem{Developed and implemented machine learning models to predict match outcomes based on historical performance, enhancing risk management and optimizing betting strategies.}
+
+    \resumeItemListEnd      
+  \resumeSubHeadingListEnd
+\vspace{-16pt}
+ 
+%-----------PROGRAMMING SKILLS-----------
+
+ % \vspace{-16pt}
+ 
+%-----------PROGRAMMING SKILLS-----------
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.05in, label={}]
+    \item{
+        \textbf{Programming Languages}{: Python, C, C++, MATLAB} \\
+        \textbf{Operating Systems}{: Windows, Linux, Unix}\\
+        \textbf{Technologies/Frameworks}{: TensorFlow, NumPy, pandas, scikit-learn, Matplotlib, Docker, Kubernetes, GNU-Radio, srsRAN.} \\
+        \textbf{Algorithms}{: Machine Learning, Deep Learning, Natural Language Processing (NLP), Data Engineering, Machine Vision, Convolutional Neural Networks (CNN), Recurrent Neural Networks (RNN).}
+    }
+ \end{itemize}
+ \vspace{-16pt}
+
+
+
+
+%------RELEVANT COURSEWORK-------
+\section{Relevant Coursework}
+\begin{justify}
+    %\resumeSubHeadingListStart
+        % \begin{multicols}{3}
+        %     \begin{itemize}[itemsep=-5pt, parsep=3pt]
+                Data Acquisition/Modeling/Analysis, 
+                Applied Machine Learning, 
+                Probability \& Stochastic Processes, 
+                Engineering Programming: Python, 
+                Data Acquisition: Deep Learning, 
+                Pattern Recognition \& Classification, 
+                Practicum in Applied Artificial Intelligence, 
+                Applied Data Structures \& Algorithms, 
+                Engineering Programming: C++, 
+                Engineering Mathematics I–IV,  
+                Engineering Mechanics, 
+                Basic Electrical Engineering,  
+                Engineering Graphics, 
+                C Programming, 
+                Discrete Structures and Graph Theory, 
+                Data Structure, 
+                Digital Logic and Computer Architecture, 
+                Computer Graphics,
+                Analysis of Algorithm, 
+                Database Management System, 
+                Operating System, 
+                Microprocessor, 
+                Theoretical Computer Science, 
+                Software Engineering, 
+                Computer Network, 
+                Data Warehousing and Mining, 
+                System Programming and Compiler Construction, 
+                Cryptography and System Security, 
+                Mobile Computing, 
+                Artificial Intelligence, 
+                Internet of Things, 
+                Machine Learning, 
+                Big Data Analytics, 
+                Machine Vision, 
+                Blockchain, 
+                Distributed Computing, 
+                Applied Data Science 
+        %     \end{itemize}
+        % \end{multicols}
+        % \vspace*{2.0\multicolsep}
+    %\resumeSubHeadingListEnd
+\end{justify}
+
+\end{document}
